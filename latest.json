@@ -1,28 +1,28 @@
 {
-    "platform":  "android",
-    "version":  "1.8.5",
-    "notes":  "Fixed the Android 12-14 launch crash. Artwork-driven backdrops and darker tinted navigation, mini-player and Settings surfaces. Messages remembers announcements; streaks and leaderboard refreshed; Play the best part stays off by default; listening history preserves the higher total.",
-    "apk":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.8.5/Bitify-1.8.5.apk",
-    "apkSha256":  "e0947fba5575ac39d8c600504b05d9fa58d714ec6dc5f851ad3a1aa452a7145d",
-    "apks":  [
-                 {
-                     "abi":  "arm64-v8a",
-                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.8.5/Bitify-1.8.5-arm64.apk",
-                     "sha256":  "1a6594ebd2c6f59f06c8aa2b1390d3a52a6e46b9b93bf25fd098fc369634201a",
-                     "size":  74363007
-                 },
-                 {
-                     "abi":  "x86_64",
-                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.8.5/Bitify-1.8.5-x86_64.apk",
-                     "sha256":  "a699c0b1f93ebfa51e108d57954dfdd7db1849cb565fbb209698d0fa9204ca38",
-                     "size":  80939888
-                 },
-                 {
-                     "abi":  "armeabi-v7a",
-                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.8.5/Bitify-1.8.5-arm32.apk",
-                     "sha256":  "b49088d9ce171f94d73368c43f1e244d0b76220d414ae4aa5a63b0d917a6ba9e",
-                     "size":  64189265
-                 }
-             ],
-    "page":  "https://github.com/vishnu893-maker/bitify-updates/releases/tag/v1.8.5"
+    "platform": "android",
+    "version": "1.10.0",
+    "notes": "Best Part: artwork pe button jo gaane ke sabse zyada replay hue hisse pe le jaata hai. Music videos aur podcast episodes ab picture ke saath chalte hain (full player, mini player, nav bar) - quality picker ke saath. Settings me naya 'Only YT Music' switch: ON karo to video apne audio version se chalta hai aur Home se videos hat jaate hain. Settings ab 10 categories me (Downloads, Playback, Content Preferences, Appearance, Performance, Local Music, Storage, Your data, Miscellaneous, Language) - switch ab theme accent colour ka hai. YouTube Premium audio aur Direct source stream ke naye options. Home pe Find Your Mood tiles aur taste-ranked Top Picks. Replay stories ab top song ke best part se clips chalaate hain. Library cards ke naye colours. Android 12-14 launch crash fix.",
+    "apk": "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.10.0/Bitify-1.10.0-arm64.apk",
+    "apkSha256": "2e5c33d29d78c22f692c51ecdacf11f97b07d6560878184f4e840f07859ed613",
+    "apks": [
+        {
+            "abi": "arm64-v8a",
+            "url": "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.10.0/Bitify-1.10.0-arm64.apk",
+            "sha256": "2e5c33d29d78c22f692c51ecdacf11f97b07d6560878184f4e840f07859ed613",
+            "size": 72861034
+        },
+        {
+            "abi": "armeabi-v7a",
+            "url": "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.10.0/Bitify-1.10.0-arm32.apk",
+            "sha256": "78f9bfe1f8f6228719882a4b3e2d89d80824597b210eded68399ee09162df259",
+            "size": 62687292
+        },
+        {
+            "abi": "x86_64",
+            "url": "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.10.0/Bitify-1.10.0-x86_64.apk",
+            "sha256": "e52453972aed27b23f13d3f500128bfb40c32385d1e088e712f5c316f67711b4",
+            "size": 79437915
+        }
+    ],
+    "page": "https://github.com/vishnu893-maker/bitify-updates/releases/tag/v1.10.0"
 }
