@@ -1,28 +1,28 @@
 {
-    "platform": "android",
-    "version": "1.10.0",
-    "notes": "Best Part: artwork pe button jo gaane ke sabse zyada replay hue hisse pe le jaata hai. Music videos aur podcast episodes ab picture ke saath chalte hain (full player, mini player, nav bar) - quality picker ke saath. Settings me naya 'Only YT Music' switch: ON karo to video apne audio version se chalta hai aur Home se videos hat jaate hain. Settings ab 10 categories me (Downloads, Playback, Content Preferences, Appearance, Performance, Local Music, Storage, Your data, Miscellaneous, Language) - switch ab theme accent colour ka hai. YouTube Premium audio aur Direct source stream ke naye options. Home pe Find Your Mood tiles aur taste-ranked Top Picks. Replay stories ab top song ke best part se clips chalaate hain. Library cards ke naye colours. Android 12-14 launch crash fix.",
-    "apk": "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.10.0/Bitify-1.10.0-arm64.apk",
-    "apkSha256": "2e5c33d29d78c22f692c51ecdacf11f97b07d6560878184f4e840f07859ed613",
-    "apks": [
-        {
-            "abi": "arm64-v8a",
-            "url": "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.10.0/Bitify-1.10.0-arm64.apk",
-            "sha256": "2e5c33d29d78c22f692c51ecdacf11f97b07d6560878184f4e840f07859ed613",
-            "size": 72861034
-        },
-        {
-            "abi": "armeabi-v7a",
-            "url": "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.10.0/Bitify-1.10.0-arm32.apk",
-            "sha256": "78f9bfe1f8f6228719882a4b3e2d89d80824597b210eded68399ee09162df259",
-            "size": 62687292
-        },
-        {
-            "abi": "x86_64",
-            "url": "https://github.com/vishnu893-maker/bitify-updates/releases/download/v1.10.0/Bitify-1.10.0-x86_64.apk",
-            "sha256": "e52453972aed27b23f13d3f500128bfb40c32385d1e088e712f5c316f67711b4",
-            "size": 79437915
-        }
-    ],
-    "page": "https://github.com/vishnu893-maker/bitify-updates/releases/tag/v1.10.0"
+    "platform":  "android",
+    "version":  "2.0.0",
+    "notes":  "Bitify 2.0.0\n\n- Find Your Mood section removed from Home.\n- Every Top Picks card now responds to a tap.\n- Dark theme bottom navigation bar is properly dark.\n- Streak now has a 48-hour grace: one missed day no longer breaks it.",
+    "apk":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.0.0/Bitify-2.0.0.apk",
+    "page":  "https://github.com/vishnu893-maker/bitify-updates/releases/tag/v2.0.0",
+    "apkSha256":  "9be03498de76724dcc22929d4c09a90f42add4eb8acd608a2d0ef07faf1e3a0b",
+    "apks":  [
+                 {
+                     "abi":  "arm64-v8a",
+                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.0.0/Bitify-2.0.0-arm64.apk",
+                     "sha256":  "640eb6106507243824a2a7de777b14c3651ecfeab667ce96b36da21e69a1c9d2",
+                     "size":  72861514
+                 },
+                 {
+                     "abi":  "x86_64",
+                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.0.0/Bitify-2.0.0-x86_64.apk",
+                     "sha256":  "f3c9de45bb7148755b3ebea657bd448fe4a2cd99d67ffba5a3c4ae4e1ee3f960",
+                     "size":  79438395
+                 },
+                 {
+                     "abi":  "armeabi-v7a",
+                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.0.0/Bitify-2.0.0-arm32.apk",
+                     "sha256":  "3bf0a0c114fbb451af133903ebd3ab6bcfd4326d075ffef655e6085c8bc19bd4",
+                     "size":  62687772
+                 }
+             ]
 }
